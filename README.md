@@ -1,4 +1,4 @@
-# Proyecto Tienda de Arte — Modelo de datos con JPA/Hibernate
+# Proyecto Tienda de Arte (Modelo de datos con JPA/Hibernate)
 
 **Nombre:** Amy Gómez   
 **Carrera:** Ingeniería en Software  
