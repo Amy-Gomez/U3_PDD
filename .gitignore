@@ -1,0 +1,11 @@
+target/
+src/main/resources/META-INF/persistence.xml
+.idea/
+*.iml
+nbproject/private/
+nb-configuration.xml
+*.orig
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
